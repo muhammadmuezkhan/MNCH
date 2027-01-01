@@ -1,0 +1,23 @@
+# MNCH AI Assistant - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+fastapi
+uvicorn
+python-dotenv
+
+# LangChain ecosystem
+langchain
+langchain-community
+langgraph
+langchain-google-genai
+
+# Google Gemini
+google-genai
+
+# Vector store + embeddings
+chromadb
+sentence-transformers
+
+# API + data validation
+python-multipart
+pydantic
